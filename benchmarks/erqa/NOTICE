@@ -1,0 +1,14 @@
+ERQA: review labels
+
+Copyright 2026 Amazon.com, Inc. or its affiliates.
+The labels, id lists and documentation in this directory are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+This copyright covers only the review labels and documentation written by Amazon.
+It does not extend to ERQA or any of its content, which belongs to its
+respective owners.
+
+This directory contains no data from ERQA; it refers to its items by their
+upstream ids only. ERQA is the work of Google DeepMind (Gemini Robotics):
+  https://github.com/embodiedreasoning/ERQA
+
+This project is not affiliated with or endorsed by the ERQA authors.

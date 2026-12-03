@@ -1,0 +1,16 @@
+EgoPlan-Bench2: review labels
+
+Copyright 2026 Amazon.com, Inc. or its affiliates.
+The labels, id lists and documentation in this directory are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+This copyright covers only the review labels and documentation written by Amazon.
+It does not extend to EgoPlan-Bench2 or any of its content, which belongs to its
+respective owners.
+
+This directory contains no data from EgoPlan-Bench2; it refers to its items by their
+upstream ids only. EgoPlan-Bench2 is the work of Qiu et al.:
+  https://huggingface.co/datasets/qiulu66/EgoPlan-Bench2
+
+This work relies on the Ego4D database. Its license requires the following attribution: "Egocentric Live 4D Perception (Ego4D) Database: A large-scale first-person video database, supporting research in multi-modal machine perception for daily life activity. Ego4D Consortium 2020. https://sites.google.com/view/ego4d/home"
+
+This project is not affiliated with or endorsed by the EgoPlan-Bench2 authors.
