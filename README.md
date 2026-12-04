@@ -4,7 +4,7 @@ Human review labels for four public benchmarks. For each benchmark we list the i
 reviewers found problematic: items to drop, items with a wrong answer key, items whose question
 or instruction needs rewording, and items whose target mask is wrong.
 
-These labels were released alongside FAR-1. Read more in our [blog post](https://far.amazon/).
+These labels were released alongside FAR-1. Read more in our [blog post](https://far.amazon/blog/far-1-base/).
 
 **This repository contains no data from the benchmarks themselves**: no images, questions,
 answers or masks. Each item is identified by its id in the official release. Get the benchmarks
