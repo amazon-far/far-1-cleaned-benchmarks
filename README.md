@@ -4,6 +4,8 @@ Human review labels for four public benchmarks. For each benchmark we list the i
 reviewers found problematic: items to drop, items with a wrong answer key, items whose question
 or instruction needs rewording, and items whose target mask is wrong.
 
+These labels were released alongside FAR-1. Read more in our [blog post](https://far.amazon/).
+
 **This repository contains no data from the benchmarks themselves**: no images, questions,
 answers or masks. Each item is identified by its id in the official release. Get the benchmarks
 from their official sources (linked below), at the version listed.
@@ -50,7 +52,7 @@ If you use these labels, please cite our report and the benchmarks you use:
 
 ```bibtex
 @misc{far2026far1,
-  title  = {FAR-1: a robotics-native omni model},
+  title  = {FAR-1: a robotics-native omni-model},
   author = {{FAR Technical Staff}},
   year   = {2026},
   month  = {December},
