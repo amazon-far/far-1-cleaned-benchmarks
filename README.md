@@ -51,9 +51,9 @@ If you use these labels, please cite our report and the benchmarks you use:
 ```bibtex
 @misc{far2026far1,
   title  = {FAR-1: a robotics-native omni model},
-  author = {{FAR team}},
+  author = {{FAR Technical Staff}},
   year   = {2026},
   month  = {December},
-  url    = {TODO},
+  url    = {},
 }
 ```
