@@ -56,6 +56,9 @@ If you use these labels, please cite our report and the benchmarks you use:
   author = {{FAR Technical Staff}},
   year   = {2026},
   month  = {December},
-  url    = {},
+  eprint        = {2612.06623},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url    = {https://arxiv.org/abs/2612.06623},
 }
 ```
